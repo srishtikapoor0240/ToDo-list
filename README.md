@@ -12,4 +12,4 @@ This project helps users add, delete, and manage daily tasks efficiently while p
 ## Author
 Srishti Kapoor  
 B.Tech CSE (IoT), VIT Vellore  
-GitHub: https://github.com/your-username
+GitHub: https://github.com/srishtikapoor0240
